@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Home | Star Dome Planetarium</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Star Dome Planetarium</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shows.html">Shows</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="visit.html">Visit Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Welcome to Star Dome Planetarium</h2>
+      <p>Sit back under our giant dome and travel through the planets, stars and galaxies. We run daily space shows, astronomy sessions and telescope nights for children, students and families.</p>
+      <p id="openStatus" class="message"></p>
+    </section>
+
+    <section>
+      <h2>What you can find here</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Shows</h3>
+          <p>See the list of daily shows with timings, duration and language.</p>
+          <a href="shows.html">View shows</a>
+        </article>
+        <article class="card">
+          <h3>Astronomy Sessions</h3>
+          <p>Telescope nights, sky watching and workshops. Register online.</p>
+          <a href="sessions.html">See sessions</a>
+        </article>
+        <article class="card">
+          <h3>Tickets</h3>
+          <p>Check ticket categories and prices and book your seats.</p>
+          <a href="tickets.html">Book tickets</a>
+        </article>
+        <article class="card">
+          <h3>Visitor Information</h3>
+          <p>Opening hours, rules for visitors and a feedback form.</p>
+          <a href="visit.html">Plan your visit</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Today's shows</h2>
+      <ul id="todayShows"></ul>
+    </section>
+
+    <section>
+      <h2>Did you know?</h2>
+      <p id="factText">Press the button to read a space fact.</p>
+      <button type="button" id="factBtn">Show another fact</button>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Star Dome Planetarium. Web Technology Lab project by Prithvi Raj Singh Bhadoria (BTTC26O1105).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

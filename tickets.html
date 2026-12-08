@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Tickets | Star Dome Planetarium</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Star Dome Planetarium</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shows.html">Shows</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="tickets.html" class="active">Tickets</a></li>
+        <li><a href="visit.html">Visit Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Ticket Categories</h2>
+      <table>
+        <thead>
+          <tr><th>No.</th><th>Category</th><th>Price per person</th></tr>
+        </thead>
+        <tbody id="ticketBody"></tbody>
+      </table>
+      <p>Children below 5 years enter free. Student and senior citizen tickets need a valid ID card.</p>
+    </section>
+
+    <section>
+      <h2>Book Tickets</h2>
+      <form id="bookForm">
+        <p>
+          <label for="bName">Name:</label><br>
+          <input type="text" id="bName">
+        </p>
+        <p>
+          <label for="bPhone">Mobile number:</label><br>
+          <input type="text" id="bPhone" maxlength="10">
+        </p>
+        <p>
+          <label for="bDate">Visit date:</label><br>
+          <input type="date" id="bDate">
+        </p>
+        <p>
+          <label for="bShow">Show:</label><br>
+          <select id="bShow"></select>
+        </p>
+        <p>
+          <label for="bCategory">Ticket category:</label><br>
+          <select id="bCategory"></select>
+        </p>
+        <p>
+          <label for="bQty">Number of tickets (1 to 20):</label><br>
+          <input type="number" id="bQty" min="1" max="20" value="1">
+        </p>
+        <p><strong>Total amount: <span id="bTotal">₹ 0</span></strong></p>
+        <p id="bookMsg" class="message"></p>
+        <button type="submit">Book Now</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Star Dome Planetarium. Web Technology Lab project by Prithvi Raj Singh Bhadoria (BTTC26O1105).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

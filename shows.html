@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Shows | Star Dome Planetarium</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Star Dome Planetarium</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shows.html" class="active">Shows</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="visit.html">Visit Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Daily Shows</h2>
+      <p>All shows run every day the planetarium is open. Use the filter or search box to find a show.</p>
+
+      <form id="filterForm" class="inline-form">
+        <p>
+          <label for="catFilter">Category:</label>
+          <select id="catFilter">
+            <option value="All">All</option>
+          </select>
+        </p>
+        <p>
+          <label for="showSearch">Search by name:</label>
+          <input type="text" id="showSearch" placeholder="e.g. Moon">
+        </p>
+      </form>
+
+      <table>
+        <thead>
+          <tr><th>Time</th><th>Show</th><th>Category</th><th>Duration</th><th>Language</th></tr>
+        </thead>
+        <tbody id="showBody"></tbody>
+      </table>
+      <p id="showCount" class="message"></p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Star Dome Planetarium. Web Technology Lab project by Prithvi Raj Singh Bhadoria (BTTC26O1105).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

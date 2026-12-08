@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<planetarium>
+  <name>Star Dome Planetarium</name>
+  <shows>
+    <show id="1">
+      <title>Kids Space Adventure</title>
+      <category>Kids</category>
+      <time>10:00 AM</time>
+      <duration>20</duration>
+      <language>Hindi</language>
+    </show>
+    <show id="2">
+      <title>Journey to the Planets</title>
+      <category>Solar System</category>
+      <time>11:00 AM</time>
+      <duration>30</duration>
+      <language>Hindi</language>
+    </show>
+    <show id="3">
+      <title>Secrets of the Moon</title>
+      <category>Moon</category>
+      <time>12:30 PM</time>
+      <duration>25</duration>
+      <language>English</language>
+    </show>
+    <show id="4">
+      <title>Black Holes Explained</title>
+      <category>Space Science</category>
+      <time>2:00 PM</time>
+      <duration>35</duration>
+      <language>English</language>
+    </show>
+    <show id="5">
+      <title>Stars and Constellations</title>
+      <category>Night Sky</category>
+      <time>3:30 PM</time>
+      <duration>30</duration>
+      <language>Hindi</language>
+    </show>
+    <show id="6">
+      <title>Chandrayaan: India's Moon Mission</title>
+      <category>Space Missions</category>
+      <time>5:00 PM</time>
+      <duration>40</duration>
+      <language>Hindi</language>
+    </show>
+  </shows>
+  <tickets>
+    <ticket id="1">
+      <category>Adult</category>
+      <price>120</price>
+    </ticket>
+    <ticket id="2">
+      <category>Child (5 to 12 years)</category>
+      <price>60</price>
+    </ticket>
+    <ticket id="3">
+      <category>Student (with ID card)</category>
+      <price>80</price>
+    </ticket>
+    <ticket id="4">
+      <category>Senior Citizen (60+ years)</category>
+      <price>80</price>
+    </ticket>
+  </tickets>
+</planetarium>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Sessions | Star Dome Planetarium</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Star Dome Planetarium</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shows.html">Shows</a></li>
+        <li><a href="sessions.html" class="active">Sessions</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="visit.html">Visit Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Astronomy Sessions</h2>
+      <p>Click on a session name to read its details.</p>
+
+      <div id="accordion">
+        <button type="button" class="acc-btn"><span>Telescope Night</span><span class="sign">+</span></button>
+        <div class="panel">
+          <ul>
+            <li>Day and time: Saturday, 7:00 PM</li>
+            <li>Duration: 90 minutes</li>
+            <li>Age: 10 years and above</li>
+            <li>See the Moon, Jupiter and Saturn through large telescopes with an expert guide.</li>
+          </ul>
+        </div>
+
+        <button type="button" class="acc-btn"><span>Sky Watching for Beginners</span><span class="sign">+</span></button>
+        <div class="panel">
+          <ul>
+            <li>Day and time: Sunday, 6:00 PM</li>
+            <li>Duration: 60 minutes</li>
+            <li>Age: 8 years and above</li>
+            <li>Learn to find stars and constellations with the naked eye.</li>
+          </ul>
+        </div>
+
+        <button type="button" class="acc-btn"><span>Student Astronomy Workshop</span><span class="sign">+</span></button>
+        <div class="panel">
+          <ul>
+            <li>Day and time: Wednesday, 4:00 PM</li>
+            <li>Duration: 2 hours</li>
+            <li>Age: Class 6 to Class 12 students</li>
+            <li>Hands-on activities on the solar system, rockets and star maps.</li>
+          </ul>
+        </div>
+
+        <button type="button" class="acc-btn"><span>Meteor Shower Watch</span><span class="sign">+</span></button>
+        <div class="panel">
+          <ul>
+            <li>Day and time: Announced on the notice board before each meteor shower</li>
+            <li>Duration: 2 hours</li>
+            <li>Age: All ages (children with parents)</li>
+            <li>Watch meteors from the open ground. Bring a mat and a torch.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Register for a Session</h2>
+      <form id="sessionForm">
+        <p>
+          <label for="sName">Name:</label><br>
+          <input type="text" id="sName">
+        </p>
+        <p>
+          <label for="sEmail">Email:</label><br>
+          <input type="text" id="sEmail">
+        </p>
+        <p>
+          <label for="sSession">Session:</label><br>
+          <select id="sSession">
+            <option value="">-- Select a session --</option>
+            <option value="Telescope Night">Telescope Night</option>
+            <option value="Sky Watching for Beginners">Sky Watching for Beginners</option>
+            <option value="Student Astronomy Workshop">Student Astronomy Workshop</option>
+            <option value="Meteor Shower Watch">Meteor Shower Watch</option>
+          </select>
+        </p>
+        <p>
+          <label for="sPeople">Number of participants (1 to 10):</label><br>
+          <input type="number" id="sPeople" min="1" max="10">
+        </p>
+        <p>
+          <label for="sDate">Preferred date:</label><br>
+          <input type="date" id="sDate">
+        </p>
+        <p id="sessionMsg" class="message"></p>
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Star Dome Planetarium. Web Technology Lab project by Prithvi Raj Singh Bhadoria (BTTC26O1105).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

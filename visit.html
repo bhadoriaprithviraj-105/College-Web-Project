@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Visit Us | Star Dome Planetarium</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Star Dome Planetarium</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shows.html">Shows</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+        <li><a href="visit.html" class="active">Visit Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Opening Hours</h2>
+      <p id="openStatus" class="message"></p>
+      <table>
+        <thead>
+          <tr><th>Day</th><th>Timing</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Tuesday to Sunday</td><td>10:00 AM to 6:00 PM</td></tr>
+          <tr><td>Monday</td><td>Closed</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Rules for Visitors</h2>
+      <ul>
+        <li>Reach the hall 15 minutes before your show starts.</li>
+        <li>Entry is not allowed after the show has started.</li>
+        <li>Keep mobile phones on silent. Photography and flash are not allowed inside the dome.</li>
+        <li>Food and drinks are not allowed inside the hall.</li>
+        <li>Children below 12 years must be with an adult.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Feedback</h2>
+      <form id="feedbackForm">
+        <p>
+          <label for="fName">Name:</label><br>
+          <input type="text" id="fName">
+        </p>
+        <p>
+          <label for="fEmail">Email:</label><br>
+          <input type="text" id="fEmail">
+        </p>
+        <p>
+          <label for="fRating">Rating:</label><br>
+          <select id="fRating">
+            <option value="">-- Select --</option>
+            <option value="5">5 - Excellent</option>
+            <option value="4">4 - Very good</option>
+            <option value="3">3 - Good</option>
+            <option value="2">2 - Average</option>
+            <option value="1">1 - Poor</option>
+          </select>
+        </p>
+        <p>
+          <label for="fMsg">Your message:</label><br>
+          <textarea id="fMsg" rows="5" cols="40"></textarea>
+        </p>
+        <p id="feedbackMsg" class="message"></p>
+        <button type="submit">Submit Feedback</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Star Dome Planetarium. Web Technology Lab project by Prithvi Raj Singh Bhadoria (BTTC26O1105).</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
