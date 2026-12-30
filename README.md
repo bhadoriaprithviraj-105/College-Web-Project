@@ -1,2 +1,2 @@
 # College-Web-Project
-My Planetarium Website 
+  My Planetarium Website 
